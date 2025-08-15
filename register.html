@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Register Page</title>
+                <style>
+            body {
+                background-color: black;
+                text-align: center; 
+            }
+
+            form {
+                margin:  auto;
+                padding: 20px;
+                width: 400px; 
+                background-color: #fff;
+            }
+
+            input, select, button {
+                width: 90%;
+                padding: 10px;
+                margin: 10px;
+            }
+
+            button {
+                background-color: #4CAF50;
+                color: white; 
+                font-weight: bold;
+                font-size: medium;
+                cursor: pointer; 
+            }
+
+            button:hover {
+                background-color: #104212; 
+            }
+        
+        </style>
+    </head>
+
+<body>
+    <h1 style="color:yellow">Kickstart with an Exciting Course</h1>
+    <form action="http://localhost:8080/courses/registry" method="post">
+        <label for="name">Enter Your Name:</label><br>
+        <input name="name" id="name" type="text"/><br><br>
+        <label for="emailId">Enter Your Email id:</label><br>
+        <input name="emailId" id="emailId" type="email"/><br><br>
+        <label for="courseName">Choose Your Course</label><br>
+        <select name="courseName" id="courseName"><br>
+        <option value="Data Analyst">Data Analyst</option>
+        <option value="Backend Using Java">Backend Using Java</option>
+        <option value="Backend Using Python">Backend Using Python</option>
+        <option value="Front-End Development">Front-End Development</option>
+        </select><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    
+</body>
+</html>
